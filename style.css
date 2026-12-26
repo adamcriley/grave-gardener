@@ -42,7 +42,7 @@ button.main { background: var(--candle); color: var(--ink); font-weight: 700; }
 
 h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; line-height: 1.2; }
 
-#game {
+#game, #assembly {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -198,6 +198,41 @@ h1 { font-size: 1.25rem; }
 .choice.unready { background: var(--plum); color: var(--bone-dim); }
 #controls { display: flex; gap: 8px; }
 #controls button { flex: 1; }
+
+/* ---- Assembly ---- */
+svg { overflow: visible; }
+#assembly header { align-items: center; }
+#assembly small { color: var(--bone-dim); }
+button.small { min-height: 44px; padding: 0 14px; font-size: 0.9rem; }
+button[aria-pressed='true'] { box-shadow: inset 0 0 0 3px var(--candle); }
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 2px 6px;
+  background: var(--plum);
+  line-height: 1.25;
+}
+.card svg { width: 44px; height: 44px; margin-bottom: 4px; }
+.card:not(.in-team) svg { opacity: 0.6; }
+.card.in-team { background: var(--plum-light); }
+.card b { font-size: 0.9rem; }
+.card small { font-size: 0.72rem; }
+.details { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.portrait { display: flex; align-items: center; gap: 16px; }
+.portrait > :nth-child(2) { flex: 1; min-width: 0; }
+.portrait h2 small, .portrait p { font: 0.85rem/1.3 system-ui, sans-serif; }
+.picture { flex: none; width: 84px; height: 84px; padding: 8px; }
+.soft { color: var(--bone-dim); font-size: 0.85rem; }
+.part { background: var(--plum); }
+.compare { min-height: 5.6em; font-size: 0.9rem; }
+.compare h3 { font-size: 0.95rem; }
+mark { background: none; color: var(--candle); }
+.starting { display: grid; gap: 4px; }
+.start-square { height: 52px; border-radius: 8px; background: var(--grass); }
+.start-square:disabled { opacity: 1; }
+.start-square svg { height: 40px; width: 40px; }
+.hint { text-align: center; color: var(--candle); font-size: 0.95rem; }
 
 #result {
   position: fixed;

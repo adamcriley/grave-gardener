@@ -1,5 +1,5 @@
 // Draws the battle and plays back what happened. It never decides anything:
-// taps go to the `onTap` function from main.js, which works out what they mean.
+// main.js receives the taps and works out what they mean.
 import { getAims, getEnemyInfo, getUnit, canUndo } from '../rules/battle.js';
 import { allSquares, includes, isHeadstone, key, living, same } from '../rules/grid.js';
 import { highlights, preview, readyAction } from './selection.js';
@@ -20,14 +20,9 @@ const STATUS = {
 };
 const statuses = (unit) => Object.keys(unit.status).map((id) => ({ ...STATUS[id], value: unit.status[id] }));
 
-export function createView(data, onTap) {
+export function createView(data) {
   const squares = new Map(); // "col,row" -> button
   const pieces = new Map(); //  unit id -> element
-
-  document.addEventListener('click', (event) => {
-    const button = event.target.closest('button[data-tap]');
-    if (button && !button.disabled) onTap(button.dataset);
-  });
 
   // ---- Drawing the current state ----
 
@@ -105,12 +100,17 @@ export function createView(data, onTap) {
     for (const unit of state.units) {
       if (!pieces.has(unit.id)) {
         const piece = document.createElement('div');
-        piece.innerHTML = `${pieceArt(unit.typeId)}<div class="marks"></div>
+        piece.innerHTML = `<div class="art"></div><div class="marks"></div>
           <div class="health"><i></i><b></b></div><div class="extra"></div>`;
         pieces.set(unit.id, piece);
         $('units').append(piece);
       }
       const piece = pieces.get(unit.id);
+      const look = JSON.stringify([unit.typeId, unit.parts]);
+      if (piece.dataset.look !== look) { // parts can differ from the last battle
+        piece.dataset.look = look;
+        piece.querySelector('.art').innerHTML = pieceArt(unit.typeId, unit.parts);
+      }
       const chosen = selection.unitId === unit.id;
       const done = unit.side === 'ally' && unit.acted && unit.moved && unit.bonusMove === 0;
       piece.className = [
@@ -233,7 +233,8 @@ export function createView(data, onTap) {
     if (resultShown === state.result) return;
     resultShown = state.result;
     if (!state.result) return;
-    box.innerHTML = resultText(state) + button('rematch', 'Rematch', { className: 'main' });
+    box.innerHTML = resultText(state) + button('rematch', 'Rematch', { className: 'main' })
+      + button('changeTeam', 'Change team');
     box.querySelector('button').focus();
   }
 

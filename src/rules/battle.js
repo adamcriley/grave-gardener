@@ -46,7 +46,7 @@ export function createBattle({ data, team, seed }) {
     const { name, class: classId } = data.allies[ally];
     const { health, move } = data.classes[classId];
     return makeUnit({
-      id: ally, typeId: classId, side: 'ally', name, health, move,
+      id: ally, typeId: classId, side: 'ally', name, health, move, parts,
       skills: buildSkills(data, classId, parts), pos: { col, row: board.allyRow },
     });
   });
@@ -64,6 +64,7 @@ export function createBattle({ data, team, seed }) {
 
   return structuredClone({
     seed,
+    team, // as it was chosen, for rematches
     rng: seed,
     round: 1,
     result: null, // becomes 'win' or 'lose'

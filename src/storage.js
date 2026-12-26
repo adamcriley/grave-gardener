@@ -1,21 +1,39 @@
-// Saves the battle in the browser so a refresh or a closed tab loses nothing.
-// The game data is saved beside it: if you edit a JSON file, the old battle
-// (which carries the old numbers) is dropped and a new one starts.
-const KEY = 'grave-gardener-battle';
+// Saves the team and battle in the browser, so a refresh loses nothing.
+const TEAM_KEY = 'grave-gardener-team';
+const BATTLE_KEY = 'grave-gardener-battle';
 
-export function saveBattle(data, state) {
+function save(key, value) {
   try {
-    localStorage.setItem(KEY, JSON.stringify({ data: JSON.stringify(data), state }));
+    localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // Storage can be full or switched off. The battle still works, just unsaved.
+    // Storage can be full or switched off. The game still works, just unsaved.
   }
 }
 
-export function loadBattle(data) {
+function load(key) {
   try {
-    const saved = JSON.parse(localStorage.getItem(KEY));
-    return saved && saved.data === JSON.stringify(data) ? saved.state : null;
+    return JSON.parse(localStorage.getItem(key));
   } catch {
     return null;
+  }
+}
+
+export const saveTeam = (team) => save(TEAM_KEY, team);
+export const loadTeam = () => load(TEAM_KEY);
+
+// The game data is saved beside the battle: if you edit a JSON file, the old
+// battle (which carries the old numbers) is dropped.
+export const saveBattle = (data, state) => save(BATTLE_KEY, { data: JSON.stringify(data), state });
+
+export function loadBattle(data) {
+  const saved = load(BATTLE_KEY);
+  return saved?.data === JSON.stringify(data) ? saved.state : null;
+}
+
+export function clearBattle() {
+  try {
+    localStorage.removeItem(BATTLE_KEY);
+  } catch {
+    // Nothing was saved, so there is nothing to clear.
   }
 }

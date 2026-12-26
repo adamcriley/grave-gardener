@@ -32,7 +32,44 @@ const PIECES = {
     <path d="M32 76h36" ${LINE}/>`,
 };
 
-export const pieceArt = (typeId) => svg(PIECES[typeId]);
+// Monster parts, drawn around their own center (0, 0) so any class can wear them.
+const PARTS = {
+  drakeClaw: `<path d="M-14 -8Q4 -14 10 4L4 14Q-10 10 -14 -8Z" fill="#d0643a" ${LINE}/>
+    <path d="M10 2l12 2M8 9l10 9M2 13l2 13" stroke="#efe6d2" stroke-width="6" stroke-linecap="round"/>`,
+  ramFist: `<circle cx="4" cy="4" r="17" fill="#c9a56a" ${LINE}/>
+    <path d="M4 4q5-5 7 2t-9 7q-9-4-6-13t17-6" fill="none" stroke="#1b1523" stroke-width="4" stroke-linecap="round"/>`,
+  leechHand: `<path d="M-14 -10Q10 -18 16 4Q18 20 2 20Q-12 18 -14 -10Z" fill="#a34e78" ${LINE}/>
+    <circle cx="5" cy="8" r="7" fill="#1b1523"/><path d="M5 1v4M5 15v-4M-2 8h4M12 8h-4" stroke="#efe6d2" stroke-width="2.5"/>`,
+
+  owlSkull: `<path d="M-26 -14L-14 -10Q0 -20 14 -10L26 -14Q28 14 0 15Q-28 14 -26 -14Z" fill="#efe6d2" ${LINE}/>
+    <circle cx="-11" cy="0" r="7" fill="#1b1523"/><circle cx="11" cy="0" r="7" fill="#1b1523"/><path d="M-4 5h8L0 14Z" fill="#f0b64f"/>`,
+  houndSkull: `<path d="M-24 -18L-10 -10H10L24 -18L20 6L10 14H-10L-20 6Z" fill="#d9c9a8" ${LINE}/>
+    ${eyes(-9, 9, -1, 4)}<path d="M-8 14v7M0 14v7M8 14v7" stroke="#efe6d2" stroke-width="4"/>`,
+  wispSkull: `<path d="M-20 12Q-26 -8 -12 -12L-8 -24L0 -14L9 -26L12 -12Q26 -8 20 12Z" fill="#a9d8d4" ${LINE}/>
+    ${eyes(-8, 8, 0, 4)}`,
+
+  mothWings: `<path d="M-8 0Q-34 -40 -54 -24Q-58 0 -36 8Q-50 22 -36 34Q-16 34 -8 6Z" fill="#b9a2cf" ${LINE}/>
+    <path d="M8 0Q34 -40 54 -24Q58 0 36 8Q50 22 36 34Q16 34 8 6Z" fill="#b9a2cf" ${LINE}/>
+    <circle cx="-40" cy="-12" r="6" fill="#54456a"/><circle cx="40" cy="-12" r="6" fill="#54456a"/>`,
+  tortoiseShell: `<ellipse cx="0" cy="0" rx="50" ry="42" fill="#8a6a3c" ${LINE}/>
+    <path d="M-50 0h100M-34 -30L-20 0L-34 30M34 -30L20 0L34 30" stroke="#5e4524" stroke-width="5" fill="none"/>`,
+  thornCoat: `<path d="M0 -50L10 -36L28 -46L30 -28L50 -26L42 -8L56 4L40 14L46 34L26 32L16 46L0 36L-16 46L-26 32L-46 34L-40 14L-56 4L-42 -8L-50 -26L-30 -28L-28 -46L-10 -36Z" fill="#5a7a3e" ${LINE}/>`,
+};
+
+// Where each class wears its parts.
+const WEAR = {
+  warrior: { arm: [88, 64], head: [50, 22], back: [50, 54] },
+  mage: { arm: [78, 70], head: [50, 32], back: [50, 58] },
+  rogue: { arm: [84, 66], head: [50, 24], back: [50, 54] },
+  druid: { arm: [86, 68], head: [50, 26], back: [50, 56] },
+};
+
+export function pieceArt(typeId, parts = {}) {
+  const worn = (slot) => (parts?.[slot]
+    ? `<g transform="translate(${WEAR[typeId][slot].join(' ')})">${PARTS[parts[slot]]}</g>` : '');
+  // Backs go behind the body, heads and arms in front.
+  return svg(worn('back') + PIECES[typeId] + worn('head') + worn('arm'));
+}
 
 export const headstoneArt = svg(`<path d="M22 92V40Q22 12 50 12Q78 12 78 40V92Z" fill="#a49dab" ${LINE}/>
   <path d="M36 42h28M36 56h28M40 70h20" stroke="#625a6b" stroke-width="5"/><path d="M8 94h84" stroke="#2c3727" stroke-width="8"/>`);
