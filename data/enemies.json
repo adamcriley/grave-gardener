@@ -1,0 +1,5 @@
+{
+  "boneRat": { "name": "Bone Rat", "health": 5, "move": 3, "skills": { "usual": "bite", "other": "nipAndRun" } },
+  "gravewisp": { "name": "Gravewisp", "health": 6, "move": 2, "skills": { "usual": "bolt", "other": "flare" } },
+  "tombGolem": { "name": "Tomb Golem", "health": 12, "move": 1, "skills": { "usual": "slam", "other": "quake" } }
+}

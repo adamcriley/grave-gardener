@@ -1,0 +1,6 @@
+{
+  "gertie": { "name": "Gertie", "class": "warrior", "quirk": "Apologizes to everyone she hits" },
+  "clarence": { "name": "Clarence", "class": "mage", "quirk": "Insists he is not dead" },
+  "otis": { "name": "Otis", "class": "rogue", "quirk": "Collects buttons and counts them mid-fight" },
+  "myrtle": { "name": "Myrtle", "class": "druid", "quirk": "Has named every worm in the garden" }
+}

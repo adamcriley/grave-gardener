@@ -1,0 +1,13 @@
+{
+  "drakeClaw": { "name": "Drake Claw", "slot": "arm", "text": "The target also burns", "change": { "addEffects": [{ "on": "target", "type": "burn", "damage": 1, "rounds": 2 }] } },
+  "ramFist": { "name": "Ram Fist", "slot": "arm", "text": "The target is also shoved 1 square", "change": { "addEffects": [{ "on": "target", "type": "shove", "amount": 1 }] } },
+  "leechHand": { "name": "Leech Hand", "slot": "arm", "text": "The user regains 1 health when it deals damage", "change": { "addEffects": [{ "on": "user", "type": "leech", "amount": 1 }] } },
+
+  "owlSkull": { "name": "Owl Skull", "slot": "head", "text": "Add 1 extra square touching the pattern", "change": { "set": { "extraSquares": 1 } } },
+  "houndSkull": { "name": "Hound Skull", "slot": "head", "text": "If the skill defeats an enemy, it has no cooldown", "change": { "set": { "noCooldownOnDefeat": true } } },
+  "wispSkull": { "name": "Wisp Skull", "slot": "head", "text": "Enemies hit move 1 less on their next turn, to a minimum of 0", "change": { "addEffects": [{ "on": "target", "type": "slow", "amount": 1 }] } },
+
+  "mothWings": { "name": "Moth Wings", "slot": "back", "text": "After using the skill, the user can move 1 extra square", "change": { "addEffects": [{ "on": "user", "type": "bonusMove", "amount": 1 }] } },
+  "tortoiseShell": { "name": "Tortoise Shell", "slot": "back", "text": "The next hit the user takes deals 2 less damage", "change": { "addEffects": [{ "on": "user", "type": "shell", "amount": 2 }] } },
+  "thornCoat": { "name": "Thorn Coat", "slot": "back", "text": "Adjacent enemies that hit the user before its next turn take 2 damage", "change": { "addEffects": [{ "on": "user", "type": "thornCoat", "amount": 2 }] } }
+}

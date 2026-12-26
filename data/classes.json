@@ -1,0 +1,6 @@
+{
+  "warrior": { "name": "Warrior", "health": 10, "move": 2, "skills": { "basic": "attack", "area": "cleave", "utility": "block" } },
+  "mage": { "name": "Mage", "health": 7, "move": 2, "skills": { "basic": "spark", "area": "graveBloom", "utility": "blink" } },
+  "rogue": { "name": "Rogue", "health": 7, "move": 3, "skills": { "basic": "stab", "area": "fanOfKnives", "utility": "vanish" } },
+  "druid": { "name": "Druid", "health": 8, "move": 2, "skills": { "basic": "vineLash", "area": "briarPatch", "utility": "mend" } }
+}

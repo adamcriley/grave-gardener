@@ -1,0 +1,5 @@
+{
+  "graveGrasp": { "name": "Grave Grasp", "text": "Hands hold one enemy in place, so it cannot move on its next turn", "targets": ["enemy"], "effect": { "type": "root" } },
+  "restitch": { "name": "Restitch", "text": "Restore 4 health to one ally still on the board", "targets": ["ally"], "effect": { "type": "heal", "amount": 4 } },
+  "tradePlaces": { "name": "Trade Places", "text": "Swap the positions of any two units, without triggering thorns", "targets": ["any", "any"], "effect": { "type": "swap" } }
+}

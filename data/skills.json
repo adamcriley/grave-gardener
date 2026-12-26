@@ -1,0 +1,24 @@
+{
+  "attack": { "name": "Attack", "text": "3 damage to an adjacent enemy", "aim": "enemy", "pattern": "single", "range": 1, "damage": 3, "flankBonus": 1, "effects": [], "cooldown": 0 },
+  "cleave": { "name": "Cleave", "text": "2 damage to the square in front and the squares on either side of it", "aim": "square", "pattern": "cleave", "minRange": 1, "range": 1, "damage": 2, "effects": [], "cooldown": 1 },
+  "block": { "name": "Block", "text": "Each hit taken deals 2 less damage until her next turn", "aim": "none", "pattern": "none", "effects": [{ "on": "user", "type": "guard", "amount": 2 }], "cooldown": 1 },
+
+  "spark": { "name": "Spark", "text": "2 damage to an enemy up to 3 away", "aim": "enemy", "pattern": "single", "range": 3, "damage": 2, "flankBonus": 1, "effects": [], "cooldown": 0 },
+  "graveBloom": { "name": "Grave Bloom", "text": "2 damage in a plus shape of 5 squares, centered up to 3 away", "aim": "square", "pattern": "plus", "range": 3, "damage": 2, "effects": [], "cooldown": 1 },
+  "blink": { "name": "Blink", "text": "Teleport to an empty square up to 3 away", "aim": "emptySquare", "pattern": "none", "range": 3, "effects": [{ "on": "user", "type": "teleport" }], "cooldown": 1 },
+
+  "stab": { "name": "Stab", "text": "2 damage to an adjacent enemy, and flanking adds 2 in place of 1", "aim": "enemy", "pattern": "single", "range": 1, "damage": 2, "flankBonus": 2, "effects": [], "cooldown": 0 },
+  "fanOfKnives": { "name": "Fan of Knives", "text": "2 damage to all 4 adjacent squares", "aim": "none", "pattern": "around", "radius": 1, "damage": 2, "effects": [], "cooldown": 1 },
+  "vanish": { "name": "Vanish", "text": "Enemies cannot target him until his next turn, but area skills still hit", "aim": "none", "pattern": "none", "effects": [{ "on": "user", "type": "vanish" }], "cooldown": 1 },
+
+  "vineLash": { "name": "Vine Lash", "text": "2 damage to an enemy up to 2 away", "aim": "enemy", "pattern": "single", "range": 2, "damage": 2, "flankBonus": 1, "effects": [], "cooldown": 0 },
+  "briarPatch": { "name": "Briar Patch", "text": "1 damage in a 2 by 2 square up to 3 away, leaving thorns that hurt only enemies for 2 rounds", "aim": "square", "pattern": "twoByTwo", "range": 3, "damage": 1, "effects": [{ "on": "squares", "type": "thorns", "rounds": 2 }], "cooldown": 1 },
+  "mend": { "name": "Mend", "text": "Restore 3 health to herself or an ally up to 2 away", "aim": "ally", "pattern": "none", "range": 2, "heal": 3, "effects": [], "cooldown": 1 },
+
+  "bite": { "name": "Bite", "text": "2 damage to an adjacent ally", "aim": "enemy", "pattern": "single", "range": 1, "damage": 2, "effects": [], "cooldown": 0 },
+  "nipAndRun": { "name": "Nip and Run", "text": "1 damage to an adjacent ally, then move 2", "aim": "enemy", "pattern": "single", "range": 1, "damage": 1, "effects": [{ "on": "user", "type": "retreat", "amount": 2 }], "cooldown": 0 },
+  "bolt": { "name": "Bolt", "text": "2 damage to an ally up to 3 away", "aim": "enemy", "pattern": "single", "range": 3, "damage": 2, "effects": [], "cooldown": 0 },
+  "flare": { "name": "Flare", "text": "1 damage to every ally within 2 squares", "aim": "none", "pattern": "around", "radius": 2, "damage": 1, "effects": [], "cooldown": 0 },
+  "slam": { "name": "Slam", "text": "3 damage to an adjacent ally", "aim": "enemy", "pattern": "single", "range": 1, "damage": 3, "effects": [], "cooldown": 0 },
+  "quake": { "name": "Quake", "text": "2 damage to every adjacent ally", "aim": "none", "pattern": "around", "radius": 1, "damage": 2, "effects": [], "cooldown": 0 }
+}

@@ -1,0 +1,7 @@
+{
+  "teamSize": 3,
+  "thornDamage": 2,
+  "collisionDamage": 1,
+  "otherTargetChance": 0.3,
+  "usualSkillChance": 0.7
+}

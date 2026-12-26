@@ -1,0 +1,12 @@
+{
+  "cols": 4,
+  "rows": 5,
+  "allyRow": 5,
+  "headstones": [{ "col": 3, "row": 2 }],
+  "thorns": [{ "col": 1, "row": 3 }, { "col": 4, "row": 3 }],
+  "enemies": [
+    { "enemy": "boneRat", "col": 4, "row": 1 },
+    { "enemy": "gravewisp", "col": 1, "row": 1 },
+    { "enemy": "tombGolem", "col": 2, "row": 1 }
+  ]
+}
