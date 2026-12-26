@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#211a2b">
+  <title>Grave Gardener</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <header>
+      <h1 id="turn">Grave Gardener</h1>
+      <p id="round"></p>
+    </header>
+    <div id="board">
+      <div id="squares"></div>
+      <div id="units"></div>
+    </div>
+    <p id="hint" role="status"></p>
+    <section id="panel" aria-label="Details"></section>
+    <nav id="controls" aria-label="Turn"></nav>
+  </main>
+  <div id="result" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden></div>
+  <noscript>Grave Gardener needs JavaScript.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

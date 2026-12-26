@@ -1,6 +1,18 @@
 {
-  "gertie": { "name": "Gertie", "class": "warrior", "quirk": "Apologizes to everyone she hits" },
-  "clarence": { "name": "Clarence", "class": "mage", "quirk": "Insists he is not dead" },
-  "otis": { "name": "Otis", "class": "rogue", "quirk": "Collects buttons and counts them mid-fight" },
-  "myrtle": { "name": "Myrtle", "class": "druid", "quirk": "Has named every worm in the garden" }
+  "gertie": {
+    "name": "Gertie", "class": "warrior", "quirk": "Apologizes to everyone she hits",
+    "lines": { "attack": "Sorry! So sorry!", "hurt": "No, no, my fault.", "win": "I do hope they're all right." }
+  },
+  "clarence": {
+    "name": "Clarence", "class": "mage", "quirk": "Insists he is not dead",
+    "lines": { "attack": "Could a dead man do this?", "hurt": "Ow! See? Alive.", "win": "Alive and well, thank you." }
+  },
+  "otis": {
+    "name": "Otis", "class": "rogue", "quirk": "Collects buttons and counts them mid-fight",
+    "lines": { "attack": "Eleven, twelve...", "hurt": "I lost count!", "win": "Every button accounted for." }
+  },
+  "myrtle": {
+    "name": "Myrtle", "class": "druid", "quirk": "Has named every worm in the garden",
+    "lines": { "attack": "Mind the worms!", "hurt": "Careful, that's Gerald!", "win": "The worms are delighted." }
+  }
 }

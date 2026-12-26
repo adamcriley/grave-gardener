@@ -1,0 +1,5 @@
+[
+  { "ally": "gertie", "col": 1, "parts": { "arm": "ramFist", "head": "houndSkull", "back": "thornCoat" } },
+  { "ally": "clarence", "col": 2, "parts": { "arm": "drakeClaw", "head": "owlSkull", "back": "mothWings" } },
+  { "ally": "otis", "col": 3, "parts": { "arm": "leechHand", "head": "wispSkull", "back": "tortoiseShell" } }
+]

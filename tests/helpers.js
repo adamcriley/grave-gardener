@@ -1,9 +1,9 @@
 // Shared setup for the tests. Not a test file itself.
 import { readFileSync } from 'node:fs';
+import { DATA_FILES } from '../src/data.js';
 import { applyAction, createBattle, getUnit } from '../src/rules/battle.js';
 
-const FILES = ['rules', 'board', 'classes', 'allies', 'enemies', 'skills', 'parts', 'spells'];
-export const data = Object.fromEntries(FILES.map((name) => [
+export const data = Object.fromEntries(DATA_FILES.map((name) => [
   name, JSON.parse(readFileSync(new URL(`../data/${name}.json`, import.meta.url), 'utf8')),
 ]));
 

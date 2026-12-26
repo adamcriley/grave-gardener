@@ -6,7 +6,12 @@ export const PART_CHANGES = { arm: 'basic', head: 'area', back: 'utility' };
 
 export function applyPart(skill, part) {
   const { set = {}, addEffects = [] } = part.change;
-  return { ...skill, ...set, effects: [...skill.effects, ...addEffects] };
+  return {
+    ...skill,
+    ...set,
+    effects: [...skill.effects, ...addEffects],
+    part: { name: part.name, text: part.text }, // so a screen can explain the change
+  };
 }
 
 // parts looks like { arm: 'ramFist', head: 'owlSkull', back: 'mothWings' }.

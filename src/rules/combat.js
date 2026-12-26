@@ -35,15 +35,15 @@ function enterSquare(state, events, unit) {
 
 export function walk(state, events, unit, path) {
   if (path.length === 0) return;
-  const from = unit.pos;
+  // Recorded first so events read in order: the walk, then any thorn damage.
   const walked = [];
+  events.push({ type: 'move', unitId: unit.id, from: unit.pos, path: walked });
   for (const square of path) {
     unit.pos = square;
     walked.push(square);
     enterSquare(state, events, unit);
     if (unit.hp <= 0) break;
   }
-  events.push({ type: 'move', unitId: unit.id, from, path: walked });
 }
 
 // A hit is damage from a skill. Block, Tortoise Shell and Thorn Coat react to

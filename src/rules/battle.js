@@ -271,6 +271,13 @@ export function getAims(state, unitId, slot) {
   return legalAims(state, unit, unit.skills[slot]);
 }
 
+// Every unit that can be the next target of a spell, given those already chosen.
+export function getSpellTargets(state, spellId, chosen = []) {
+  const wanted = state.spells[spellId].targets[chosen.length];
+  if (state.spellUsed || !wanted) return [];
+  return living(state).filter((u) => ['any', u.side].includes(wanted) && !chosen.includes(u.id));
+}
+
 // What tapping an enemy shows: skills appear only after they have been seen.
 export function getEnemyInfo(state, unitId) {
   const { typeId, name, hp, maxHp, move: steps, skills } = getUnit(state, unitId);
