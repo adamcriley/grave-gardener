@@ -1,0 +1,39 @@
+{
+  "models": {
+    "body": { "file": "models/body/body-1.glb", "pivot": [0, 0, 0] },
+    "zombie-head": { "file": "models/zombie-head/zombie-head-1.glb", "pivot": [0, -0.36, 0] },
+    "zombie-arm": { "file": "models/zombie-arm/zombie-arm-1.glb", "pivot": [0, 0.4, 0] },
+    "ram-fist": { "file": "models/ram-fist/ram-fist-1.glb", "pivot": [0, 0.36, 0] },
+    "drake-claw": { "file": "models/drake-claw/drake-claw-1.glb", "pivot": [0, 0.36, 0] },
+    "owl-skull": { "file": "models/owl-skull/owl-skull-1.glb", "pivot": [0, 0, 0] },
+    "moth-wings": { "file": "models/moth-wings/moth-wings-1.glb", "pivot": [0, 0.4, 0.25] },
+    "clarence-body": { "file": "models/clarence-body/clarence-body-1.glb", "pivot": [0, 0, 0] },
+    "clarence-head": { "file": "models/clarence-head/clarence-head-1.glb", "pivot": [0, -0.25, 0] }
+  },
+  "allies": {
+    "round-zombie": {
+      "body": { "body": { "position": [0, 0.5, 0], "rotation": [0, -45, 0], "scale": 1 } },
+      "head": { "zombie-head": { "position": [0, 0.95, 0], "rotation": [0, 0, 0], "scale": 0.9 } },
+      "rightArm": {
+        "zombie-arm": { "position": [-0.29, 0.74, -0.11], "rotation": [0, -45, -22], "scale": 0.72 },
+        "ram-fist": { "position": [-0.29, 0.73, -0.11], "rotation": [0, 0, -22], "scale": 0.78 },
+        "drake-claw": { "position": [-0.29, 0.73, -0.11], "rotation": [0, 0, -22], "scale": 0.74 }
+      },
+      "leftArm": { "mirrorOf": "zombie-arm" },
+      "hood": { "owl-skull": { "position": [0, 1.29, -0.03], "rotation": [-6, 0, 0], "scale": 1.08 } },
+      "back": { "moth-wings": { "position": [0, 0.84, -0.34], "rotation": [-9, 180, 0], "scale": 0.85 } }
+    },
+    "clarence": {
+      "body": { "clarence-body": { "position": [0, 0.675, 0], "rotation": [0, -45, 0], "scale": 1.35 } },
+      "head": { "clarence-head": { "position": [0, 1.33, -0.08], "rotation": [0, 0, 0], "scale": 0.8 } },
+      "rightArm": {
+        "zombie-arm": { "position": [-0.195, 1.14, -0.09], "rotation": [0, -45, -16], "scale": 0.72 },
+        "ram-fist": { "position": [-0.195, 1.14, -0.09], "rotation": [0, 0, -16], "scale": 0.78 },
+        "drake-claw": { "position": [-0.195, 1.14, -0.09], "rotation": [0, 0, -16], "scale": 0.74 }
+      },
+      "leftArm": { "mirrorOf": "zombie-arm" },
+      "hood": { "owl-skull": { "position": [0, 1.57, -0.14], "rotation": [-6, 0, 0], "scale": 0.92 } },
+      "back": { "moth-wings": { "position": [0, 1.26, -0.24], "rotation": [-5, 180, 0], "scale": 0.85 } }
+    }
+  }
+}

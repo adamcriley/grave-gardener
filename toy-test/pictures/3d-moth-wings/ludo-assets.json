@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "3d-moth-wings.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\1b-zombie-with-parts-v2.png",
+        "image_type": "3d",
+        "prompt": "Show only the moth wings of this toy, as a separate toy part, large and centered. Remove the zombie, owl skull, body, arms and base completely. The pair of wings is folded: both wings hang down close together from a small, flat, round moss green mount in the top middle, like a short closed cape, narrow and symmetrical, taller than it is wide. Thick chunky wing shapes with rounded edges, dusty purple with a few large simple bone white spots. Smooth matte painted vinyl, no realistic wing texture, no thin edges.",
+        "request_id": "grave-gardener-3d-moth-wings-attempt1",
+        "n": 1
+      },
+      "job_id": "8d83d817-0870-4e20-ab89-0accbc1ed8b0",
+      "credits": 0.5,
+      "created_at": "2026-12-26T06:00:42.285Z",
+      "model": "frida",
+      "prompt": "Remove the green zombie figure, owl skull hood, body, arms, legs, clothing, and purple oval base completely, filling the removed area with the plain medium gray background, and keep only the pair of moth wings as a separate centered toy part, large in frame. Repose the wings folded together hanging down close together from a small, flat, round moss green mount in the top middle, forming a short closed cape that is narrow, symmetrical, and taller than it is wide, with thick chunky rounded-edge shapes in dusty purple with a few large simple bone white spots, in smooth matte painted vinyl with no realistic wing texture and no thin edges."
+    }
+  ]
+}

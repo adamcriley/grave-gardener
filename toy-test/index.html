@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Grave Gardener toy test: part swap</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100dvh; display: flex; flex-direction: column; background: #e9e5dc; color: #2c2633; font: 16px/1.4 system-ui, sans-serif; }
+  #stage { flex: 1; min-height: 0; display: grid; place-items: center; touch-action: none; }
+  #stage canvas { display: block; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 4px 12px; }
+  button { min-height: 44px; padding: 0 16px; border: 2px solid #5d4a78; border-radius: 10px; background: #fff; color: inherit; font: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { background: #5d4a78; color: #fff; }
+  #link { margin: 0; padding: 4px; text-align: center; }
+  a { color: #5d4a78; display: inline-block; padding: 10px; }
+  #status { margin: 0; padding: 4px 12px 12px; text-align: center; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<main id="stage"></main>
+<nav aria-label="Ally">
+  <button data-ally="round-zombie">Round zombie</button>
+  <button data-ally="clarence">Clarence</button>
+</nav>
+<nav aria-label="Right arm">
+  <button data-arm="zombie-arm">Zombie arm</button>
+  <button data-arm="ram-fist">Ram Fist</button>
+  <button data-arm="drake-claw">Drake Claw</button>
+</nav>
+<nav aria-label="Head and back">
+  <button data-extra="owl-skull" aria-pressed="false">Owl Skull</button>
+  <button data-extra="moth-wings" aria-pressed="false">Moth Wings</button>
+</nav>
+<nav aria-label="View">
+  <button data-turn="0">Front</button>
+  <button data-turn="-90">Arm side</button>
+  <button data-turn="-45">Corner</button>
+  <button data-turn="180">Back</button>
+  <button id="small" aria-pressed="false">Game size</button>
+</nav>
+<p id="link"><a href="board.html">Open the six-toy board</a></p>
+<p id="status" role="status">Loading models…</p>
+<script type="module" src="app.js?v=2"></script>
+</body>
+</html>

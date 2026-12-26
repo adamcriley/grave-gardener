@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "3a-head.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Show only the head of this toy, as a separate toy part, large and centered, front view. Remove the body, collar, arms, legs and base completely. Keep exactly the same round moss green head, ears, eyebrows, droopy eyes, nose, gentle mouth, muted colors and smooth matte vinyl. The underside of the head is closed and smooth with a small flat cut where a neck would attach. No neck, no stitches.",
+        "request_id": "grave-gardener-3a-head-attempt1",
+        "n": 1
+      },
+      "job_id": "440c1791-b67e-4d76-be09-7484960e1630",
+      "credits": 0.5,
+      "created_at": "2026-12-26T06:00:37.799Z",
+      "model": "frida",
+      "prompt": "Isolate only the toy's head as a separate toy part, enlarged large and centered in front view against the same plain muted gray background. Remove the body, purple vest and pants, cream shirt and collar, arms, hands, legs, shoes, and purple oval base completely, filling the removed area with the plain gray background. Keep exactly the same round moss-green head, small ears, raised eyebrows, droopy half-closed eyes, small nose, and gentle downturned mouth in muted colors and smooth matte vinyl. Close the underside of the head smooth and rounded with only a small flat cut where a neck would attach, with no neck and no stitches."
+    }
+  ]
+}

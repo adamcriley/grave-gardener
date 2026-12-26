@@ -1,0 +1,38 @@
+{
+  "assets": [
+    {
+      "file": "2b-zombie-arm.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Show only one arm of this toy, as a separate toy part: its right arm, the one on the left side of the picture. Remove the head, body, legs, base and other arm completely. The single arm is centered, large in the picture and hangs straight down, with the short bone white sleeve and its stitched cuff at the top and the same chunky moss green zombie hand at the bottom. The top of the sleeve is a flat, clean, round cut where it would attach to the shoulder. Same smooth matte vinyl and muted colors.",
+        "request_id": "grave-gardener-2b-attempt1",
+        "n": 1
+      },
+      "job_id": "ff0fcccb-22fe-48e2-9ff0-0d3418b5b112",
+      "credits": 0.5,
+      "created_at": "2026-12-26T05:41:42.184Z",
+      "model": "frida",
+      "prompt": "Show only the toy's right arm, the arm on the left side of the picture, as a separate toy part against the plain gray background, and completely remove the head, body, legs, base, and the other arm. Center the single arm large in the picture, hanging straight down with correct scale and perspective, with the short bone-white sleeve and its stitched cuff at the top and the same chunky moss-green zombie hand at the bottom. Make the very top of the sleeve a flat, clean, round cut where it would attach to the shoulder, with no body attached, preserving the same smooth matte vinyl material, muted colors, stitched detailing, and soft studio shading of the original toy."
+    },
+    {
+      "file": "2b-zombie-arm-attempt2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "2b-zombie-arm.png",
+        "image_type": "3d",
+        "prompt": "Keep the same single zombie arm, hand, stitched cuff, muted colors, matte vinyl and straight hanging pose. Make this change only: the top of the bone white sleeve is no longer open or hollow. It ends in a solid, closed, smooth, rounded ball-shaped shoulder, like the shoulder of a jointed doll, slightly wider than the sleeve.",
+        "request_id": "grave-gardener-2b-attempt2",
+        "n": 1
+      },
+      "job_id": "f8dfb20c-da9c-4232-9429-31ac9dd077e4",
+      "credits": 0.5,
+      "created_at": "2026-12-26T05:43:51.907Z",
+      "model": "frida",
+      "prompt": "Replace the open hollow top of the bone-white sleeve with a solid, closed, smooth, rounded ball-shaped shoulder, like the shoulder of a jointed doll and slightly wider than the sleeve, seamlessly joined to the sleeve with the same bone-white matte vinyl texture, while keeping the same single zombie arm in its straight hanging pose, stitched cuff, green hand, muted colors, matte vinyl material, and plain grey background unchanged."
+    }
+  ]
+}

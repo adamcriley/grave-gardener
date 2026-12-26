@@ -1,0 +1,38 @@
+{
+  "assets": [
+    {
+      "file": "2a-body.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Show only the headless, armless body of this toy, as a separate toy part. Remove the head completely, leaving a small flat round moss green neck stump inside the open bone white collar. Remove both arms and both sleeves completely, leaving a flat round bone white disc edged with thick stitches at each shoulder, where an arm would attach. Keep the same round belly, purple waistcoat, pockets, patches, buttons, trousers, shoes, flat round base, muted colors, size and front view.",
+        "request_id": "grave-gardener-2a-attempt1",
+        "n": 1
+      },
+      "job_id": "d79ebdfb-4cfa-4fe3-928e-05144bb2b0c9",
+      "credits": 0.5,
+      "created_at": "2026-12-26T05:41:44.174Z",
+      "model": "frida",
+      "prompt": "Remove the head completely, leaving a small flat round moss green neck stump centered inside the open bone white collar, and remove both green arms and both bone white sleeves completely, leaving a flat round bone white disc edged with thick stitches at each shoulder where an arm would attach, while keeping the same round belly, purple waistcoat with its pockets, patches and buttons, purple trousers, bone white shoes, flat round purple base, muted colors, size, and front view unchanged."
+    },
+    {
+      "file": "2a-body-attempt2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "2a-body.png",
+        "image_type": "3d",
+        "prompt": "Keep the same headless, armless toy body, waistcoat, pockets, patches, buttons, trousers, shoes, flat round base, muted colors and front view. Make these changes only. Remove both round bone white padded discs and everything that sticks out at the shoulders. In their place, each side of the waistcoat has a smooth, closed, gently rounded shoulder with a simple stitched armhole outline lying flat on the purple surface, nothing protruding, no hole, no stump. Make the collar much lower and smaller, a small open bone white shirt collar lying flat around the short moss green neck stump.",
+        "request_id": "grave-gardener-2a-attempt2",
+        "n": 1
+      },
+      "job_id": "03fc8ef1-7a1a-4df5-b055-426f34ce9b3c",
+      "credits": 0.5,
+      "created_at": "2026-12-26T05:44:04.566Z",
+      "model": "frida",
+      "prompt": "Remove both round bone-white padded discs and everything protruding at the shoulders, replacing each with a smooth, closed, gently rounded purple waistcoat shoulder lying flat on the torso with a simple stitched armhole outline, no hole, stump, or protrusion, and make the large cream collar much lower and smaller as a small open bone-white shirt collar lying flat around the short moss-green neck stump, while keeping the headless, armless toy body, waistcoat, pockets, patches, buttons, trousers, shoes, flat round base, muted colors, and front view unchanged."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "assets": [
+    {
+      "file": "1a-plain-zombie-v1.png",
+      "command": "image create",
+      "operation_id": "createImage",
+      "body": {
+        "image_type": "3d",
+        "aspect_ratio": "ar_1_1",
+        "prompt": "Chunky painted vinyl toy, thick visible stitches where parts join, rounded edges, thick simple shapes, matte paint, muted purple, bone white and moss green, spooky but charming, plain background. One complete toy, full body, front view facing the viewer: a small round zombie in patched old-fashioned work clothes, mossy skin, a round head with a friendly tired face, flat round base. Two plain matching zombie arms with patched sleeves, held slightly away from the body, stitched on at the shoulders. A stitched seam at the neck.",
+        "request_id": "grave-gardener-1a-attempt1",
+        "n": 2
+      },
+      "job_id": "c4448f20-c665-45e6-976d-6509e45df98a",
+      "credits": 1,
+      "created_at": "2026-12-26T05:29:15.684Z",
+      "model": "frida",
+      "prompt": "Full-color 3D render, studio product shot: one complete chunky painted vinyl toy centered in full view against a plain solid neutral grey background, lit with soft diffuse studio light from all sides with no harsh shadows and no shadow cast on the ground, the entire model in sharp focus from front to back. The small round zombie stands upright in a front-facing A-pose on a flat round base, legs straight and slightly apart, both arms straight and hanging 45 degrees out from the body with the hands well out at the sides. It has a large round head with moss green skin, a friendly tired face with heavy half-closed eyes, drooping eyelids, a small flat nose, and a short straight mouth, a thick stitched seam around the neck where the head joins the body, and a short round torso. It wears patched old-fashioned work clothes in matte muted purple and bone white: a long-sleeved muted purple work shirt with bone white patches stitched at the elbows and chest, visible bone white stitching at the cuffs and shoulder seams, loose moss green trousers with patched knees, and chunky bone white shoes resting flat on the base. The two plain matching zombie arms have moss green hands and are stitched on at the shoulders with thick visible stitches, the seams, patches, edges, and matte painted surfaces all rendered as thick simple rounded shapes.",
+      "variation_set": "79a488b8",
+      "variation": 1
+    },
+    {
+      "file": "1a-plain-zombie-v2.png",
+      "command": "image create",
+      "operation_id": "createImage",
+      "body": {
+        "image_type": "3d",
+        "aspect_ratio": "ar_1_1",
+        "prompt": "Chunky painted vinyl toy, thick visible stitches where parts join, rounded edges, thick simple shapes, matte paint, muted purple, bone white and moss green, spooky but charming, plain background. One complete toy, full body, front view facing the viewer: a small round zombie in patched old-fashioned work clothes, mossy skin, a round head with a friendly tired face, flat round base. Two plain matching zombie arms with patched sleeves, held slightly away from the body, stitched on at the shoulders. A stitched seam at the neck.",
+        "request_id": "grave-gardener-1a-attempt1",
+        "n": 2
+      },
+      "job_id": "c4448f20-c665-45e6-976d-6509e45df98a",
+      "credits": 1,
+      "created_at": "2026-12-26T05:29:15.684Z",
+      "model": "frida",
+      "prompt": "Full-color 3D render, studio product shot: one complete chunky painted vinyl toy shown from the front in full-body view against a plain solid neutral grey background, evenly and uniformly lit with soft diffuse studio lighting and crisp focus across every surface. The small round zombie stands in a front-facing A-pose on a flat round base in muted purple, legs straight and slightly apart, arms straight and held 45 degrees away from the torso, hands open and clear of the body at both sides. Its round head and short round body are moss green with matte painted vinyl texture and rounded edges, with a tired friendly face made of drooping eyelids over dark eyes, raised inner brows, a small rounded nose, and a flat tired mouth. A thick bone white stitched seam encircles the neck, and matching thick stitches join the two plain moss green arms at the shoulders and the head to the torso. The zombie wears old-fashioned work clothes: a bone white long-sleeved shirt under a muted purple patched work vest with moss green patches at the lower front, thick visible stitches along every patch edge, button placket, cuff, and side seam, loose muted purple trousers with a moss green knee patch on the right leg, and thick-soled bone white shoes standing flat on the base.",
+      "variation_set": "79a488b8",
+      "variation": 2
+    },
+    {
+      "file": "1a-plain-zombie-attempt2-v1.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1a-plain-zombie-v2.png",
+        "reference_image": "1a-plain-zombie-v1.png",
+        "image_type": "3d",
+        "prompt": "Keep the same zombie toy, waistcoat, bone shirt sleeves, pockets, patches, arm pose, front view and flat round base. Make these changes only. Body: much rounder and wider with a plump barrel belly, short and squat. Legs: much shorter and stubby. Head: remove all of the white stitching that runs around the sides and bottom of the head, leaving a smooth, clean chin and jaw with no seam or stitches. Face: large, open, droopy eyes with bone white eyeballs and dark pupils like the reference image, and a small gentle, friendly tired mouth in place of the deep frown. Colors: softer and more muted, with dusty purple, bone white and grayish moss green in matte paint. Keep the stitched seams where the bone sleeves meet the waistcoat at both shoulders.",
+        "request_id": "grave-gardener-1a-attempt2",
+        "n": 2
+      },
+      "job_id": "9f0d91f7-b93e-4b06-9464-e59ef3fa378d",
+      "credits": 1,
+      "created_at": "2026-12-26T05:33:39.648Z",
+      "model": "frida",
+      "prompt": "Edit this zombie toy figure to keep its waistcoat, bone shirt sleeves, pockets, patches, arm pose, front view, and flat round base. Make the body much rounder, wider, short and squat with a plump barrel belly, and make the legs much shorter and stubby. Remove all of the white stitching running around the sides and bottom of the head, leaving a smooth, clean chin and jaw with no seam or stitches. Change the face to large, open, droopy eyes with bone white eyeballs and dark pupils like the reference image, and replace the deep frown with a small, gentle, friendly tired mouth. Soften and mute the colors to dusty purple, bone white, and grayish moss green in matte paint, while keeping the stitched seams where the bone sleeves meet the waistcoat at both shoulders.",
+      "variation_set": "22bc4e66",
+      "variation": 1
+    },
+    {
+      "file": "1a-plain-zombie-attempt2-v2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1a-plain-zombie-v2.png",
+        "reference_image": "1a-plain-zombie-v1.png",
+        "image_type": "3d",
+        "prompt": "Keep the same zombie toy, waistcoat, bone shirt sleeves, pockets, patches, arm pose, front view and flat round base. Make these changes only. Body: much rounder and wider with a plump barrel belly, short and squat. Legs: much shorter and stubby. Head: remove all of the white stitching that runs around the sides and bottom of the head, leaving a smooth, clean chin and jaw with no seam or stitches. Face: large, open, droopy eyes with bone white eyeballs and dark pupils like the reference image, and a small gentle, friendly tired mouth in place of the deep frown. Colors: softer and more muted, with dusty purple, bone white and grayish moss green in matte paint. Keep the stitched seams where the bone sleeves meet the waistcoat at both shoulders.",
+        "request_id": "grave-gardener-1a-attempt2",
+        "n": 2
+      },
+      "job_id": "9f0d91f7-b93e-4b06-9464-e59ef3fa378d",
+      "credits": 1,
+      "created_at": "2026-12-26T05:33:39.648Z",
+      "model": "frida",
+      "prompt": "Modify this front-view zombie toy, preserving its waistcoat, bone-colored shirt sleeves, green pockets and patches, outstretched arm pose, and flat round base. Reshape it into a much rounder, wider, short and squat body with a plump barrel belly and much shorter, stubby legs. Strip away every white stitch around the sides and lower edge of the head so the chin and jaw are completely smooth and seam-free. Give it a friendly tired expression with large, open, droopy eyes featuring bone white eyeballs and dark pupils as in the reference image, plus a small, gentle tired mouth instead of the deep frown. Recolor it in softer, more muted dusty purple, bone white, and grayish moss green matte paint, keeping the stitched seams at both shoulders where the bone sleeves meet the waistcoat.",
+      "variation_set": "22bc4e66",
+      "variation": 2
+    },
+    {
+      "file": "1b-zombie-with-parts-v1.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Keep the same zombie toy, pose, face, clothes, muted colors, front view and flat round base. Make these changes only. Replace only the arm on the left side of the picture (its right arm) with a single heavy, chunky arm ending in one big curled ram's horn as the fist, stitched on at the shoulder where the bone sleeve was, held slightly out so it does not touch the belly. Keep the plain zombie arm with the bone sleeve on the right side of the picture exactly as it is. Add an oversized bone white owl skull worn over its head as a hood, wide enough to cover the ears, open at the front so the whole face still shows. Add a pair of folded moth wings in dusty purple and bone white on its back, visible on both sides behind the body.",
+        "request_id": "grave-gardener-1b-attempt1",
+        "n": 2
+      },
+      "job_id": "1b40d996-13cb-4f49-9b7f-851d931a61ea",
+      "credits": 1,
+      "created_at": "2026-12-26T05:36:29.620Z",
+      "model": "frida",
+      "prompt": "Edit this image, keeping the same green zombie toy in the same front-facing pose, with the same bored facial expression, drooping eyelids, purple stitched vest and trousers with green pockets and patches, cream shirt and shoes, muted colors, and flat round purple base on the plain gray background. Replace only the arm on the left side of the picture, the toy's right arm, removing its cream sleeve and green hand, with a single heavy, chunky green arm ending in one big curled ram's horn used as the fist, stitched on at the shoulder seam and held slightly out away from the body so it does not touch the belly. Keep the plain green zombie arm with its cream bone-colored sleeve on the right side of the picture exactly unchanged. Add an oversized bone-white owl skull worn over the head like a hood, wide enough to cover both ears, open at the front like a mask so the entire green face, eyebrows, eyes, nose, and mouth remain fully visible. Add a pair of folded moth wings in dusty purple and bone white attached to its back, folded behind the torso and visible peeking out on both sides of the body.",
+      "variation_set": "e34498be",
+      "variation": 1
+    },
+    {
+      "file": "1b-zombie-with-parts-v2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Keep the same zombie toy, pose, face, clothes, muted colors, front view and flat round base. Make these changes only. Replace only the arm on the left side of the picture (its right arm) with a single heavy, chunky arm ending in one big curled ram's horn as the fist, stitched on at the shoulder where the bone sleeve was, held slightly out so it does not touch the belly. Keep the plain zombie arm with the bone sleeve on the right side of the picture exactly as it is. Add an oversized bone white owl skull worn over its head as a hood, wide enough to cover the ears, open at the front so the whole face still shows. Add a pair of folded moth wings in dusty purple and bone white on its back, visible on both sides behind the body.",
+        "request_id": "grave-gardener-1b-attempt1",
+        "n": 2
+      },
+      "job_id": "1b40d996-13cb-4f49-9b7f-851d931a61ea",
+      "credits": 1,
+      "created_at": "2026-12-26T05:36:29.620Z",
+      "model": "frida",
+      "prompt": "Keep the existing zombie toy's pose, front view, bald green head, sleepy unimpressed face, purple outfit with stitching and green and cream details, muted palette, and flat round purple base exactly as shown. Make only these changes: on the left side of the picture, replace the toy's right arm and its cream sleeve with one thick, heavy arm ending in a single large curled ram's horn forming the fist, visibly stitched onto the shoulder and angled slightly outward with clear space between the arm and the belly. Leave the arm on the right side of the picture completely untouched, preserving its plain green hand and cream sleeve. Place an oversized bone-white owl skull over the top and sides of the head as an open-front hood, large enough to cover the ears while leaving the whole face exposed and visible through the opening. Add folded moth wings in dusty purple with bone-white markings on its back, positioned behind the body so portions of both wings are clearly visible on the left and right sides.",
+      "variation_set": "e34498be",
+      "variation": 2
+    },
+    {
+      "file": "1b-zombie-with-parts-attempt2-v1.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1b-zombie-with-parts-v2.png",
+        "mask": "1b-ram-fist-mask.png",
+        "mask_mode": "replace",
+        "image_type": "3d",
+        "prompt": "A single thick, heavy, chunky monster arm in place of the old arm, hanging down and slightly out from the shoulder, clear of the belly. The upper arm is moss green, joined to the shoulder with one row of thick visible bone white stitches. There is no hand and there are no fingers: the arm itself ends in one big, rounded, tightly curled ram's horn that is the fist, bone white with a few simple thick ridges. Smooth matte painted vinyl toy material that matches the rest of the toy, rounded edges, thick simple shapes, no realistic horn texture.",
+        "request_id": "grave-gardener-1b-attempt2",
+        "n": 2
+      },
+      "job_id": "a65fdff4-2cd8-430f-ba0e-233381f5fd11",
+      "credits": 1,
+      "created_at": "2026-12-26T05:39:33.975Z",
+      "model": "frida",
+      "variation_set": "836628d5",
+      "variation": 1
+    },
+    {
+      "file": "1b-zombie-with-parts-attempt2-v2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "1b-zombie-with-parts-v2.png",
+        "mask": "1b-ram-fist-mask.png",
+        "mask_mode": "replace",
+        "image_type": "3d",
+        "prompt": "A single thick, heavy, chunky monster arm in place of the old arm, hanging down and slightly out from the shoulder, clear of the belly. The upper arm is moss green, joined to the shoulder with one row of thick visible bone white stitches. There is no hand and there are no fingers: the arm itself ends in one big, rounded, tightly curled ram's horn that is the fist, bone white with a few simple thick ridges. Smooth matte painted vinyl toy material that matches the rest of the toy, rounded edges, thick simple shapes, no realistic horn texture.",
+        "request_id": "grave-gardener-1b-attempt2",
+        "n": 2
+      },
+      "job_id": "a65fdff4-2cd8-430f-ba0e-233381f5fd11",
+      "credits": 1,
+      "created_at": "2026-12-26T05:39:33.975Z",
+      "model": "frida",
+      "variation_set": "836628d5",
+      "variation": 2
+    }
+  ]
+}

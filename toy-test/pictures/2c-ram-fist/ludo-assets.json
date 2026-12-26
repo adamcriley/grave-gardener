@@ -1,0 +1,62 @@
+{
+  "assets": [
+    {
+      "file": "2c-ram-fist-v1.png",
+      "command": "image generate-with-style",
+      "operation_id": "generateWithStyle",
+      "body": {
+        "style_image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "aspect_ratio": "ar_1_1",
+        "prompt": "Chunky painted vinyl toy part, thick visible stitches where parts join, rounded edges, thick simple shapes, matte paint, muted purple, bone white and moss green, spooky but charming, plain background. One separate toy part on its own, with no character and no body: a thick, heavy, moss green cylinder-shaped limb hanging straight down, with a flat, clean, round cut at the top. A ring of thick bone white stitches near the bottom joins it directly to one huge, solid, tightly curled ram's horn spiral, bone white with a few simple thick ridges, wider than the limb, like a heavy club. The horn is the whole lower end of the part. Smooth painted vinyl, not realistic horn.",
+        "request_id": "grave-gardener-2c-attempt1",
+        "n": 2
+      },
+      "job_id": "ee70f80e-5ec3-4c75-9c1f-c6b626316418",
+      "credits": 1,
+      "created_at": "2026-12-26T05:42:13.576Z",
+      "model": "klimt",
+      "prompt": "A single chunky painted vinyl toy part shown in full, front-facing, in vertical rest position with no other objects. The upper portion is a thick, heavy, moss green cylinder with softly rounded sides and a flat, clean, round cut surface at the top. Near the bottom of the cylinder is a complete ring seam with evenly spaced, thick, raised bone white stitches encircling the part. Below the seam, forming the entire lower end, is one huge solid ram's horn in bone white, tightly curled into a spiral wider than the green cylinder above it. The horn has a few simple, thick raised ridges following the curl, a recessed spiral center, and broad rounded matte painted surfaces with no realistic texture.",
+      "variation_set": "e79b6aae",
+      "variation": 1
+    },
+    {
+      "file": "2c-ram-fist-v2.png",
+      "command": "image generate-with-style",
+      "operation_id": "generateWithStyle",
+      "body": {
+        "style_image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "aspect_ratio": "ar_1_1",
+        "prompt": "Chunky painted vinyl toy part, thick visible stitches where parts join, rounded edges, thick simple shapes, matte paint, muted purple, bone white and moss green, spooky but charming, plain background. One separate toy part on its own, with no character and no body: a thick, heavy, moss green cylinder-shaped limb hanging straight down, with a flat, clean, round cut at the top. A ring of thick bone white stitches near the bottom joins it directly to one huge, solid, tightly curled ram's horn spiral, bone white with a few simple thick ridges, wider than the limb, like a heavy club. The horn is the whole lower end of the part. Smooth painted vinyl, not realistic horn.",
+        "request_id": "grave-gardener-2c-attempt1",
+        "n": 2
+      },
+      "job_id": "ee70f80e-5ec3-4c75-9c1f-c6b626316418",
+      "credits": 1,
+      "created_at": "2026-12-26T05:42:13.576Z",
+      "model": "klimt",
+      "prompt": "A single chunky painted vinyl toy part shown in full from a three-quarter view, upright and resting vertically with plain, thick forms. At the top is a heavy moss green cylinder hanging straight down, its upper end finished with a flat, circular, clean-cut face and rounded rim. A horizontal join near the lower third is marked by a full ring of thick bone white stitches, each stitch short, raised, and evenly spaced around the seam. Directly attached below the stitches is the whole lower end: a massive bone white ram's horn curled tightly into a spiral, broader than the limb and heavy in proportion. Its matte surface is smooth with rounded edges and a few broad, thick ridges wrapping around the outer curl toward the inner spiral tip.",
+      "variation_set": "e79b6aae",
+      "variation": 2
+    },
+    {
+      "file": "2c-ram-fist-attempt2.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "2c-ram-fist-v2.png",
+        "reference_image": "..\\1a-plain-zombie-attempt2-v1.png",
+        "image_type": "3d",
+        "prompt": "Keep this single toy part, with its hanging limb, ring of thick bone white stitches and big curled ram's horn at the lower end. No hand and no fingers. Make these changes only. The top of the limb is a solid, closed, smooth, rounded ball-shaped shoulder, like the shoulder of a jointed doll, instead of a flat top. The limb is a softer, muted, grayish moss green that matches the skin of the zombie in the reference image. The horn is clearly a ram's horn, not a shell: a thick horn that curls around once and tapers to a blunt pointed tip that sticks out to the side, bone white with a few simple thick ridges.",
+        "request_id": "grave-gardener-2c-attempt2",
+        "n": 1
+      },
+      "job_id": "a1bc0a36-bdf9-48ff-8a7c-63f04130126a",
+      "credits": 0.5,
+      "created_at": "2026-12-26T05:43:53.163Z",
+      "model": "frida",
+      "prompt": "Keep this single toy part centered against the plain gray background, preserving its hanging limb form, its horizontal ring of thick bone-white stitches around the lower limb, and the large curled horn at the lower end, with no hand and no fingers. Change only the top of the limb from its flat top to a solid, closed, smooth, rounded ball-shaped shoulder like the shoulder of a jointed doll. Recolor the limb from its saturated green to a softer, muted, grayish moss green matching the skin of the zombie figure in the second reference image. Reshape the cream lower form from a shell into a clearly defined ram's horn: a thick bone-white horn that curls around once and tapers to a blunt pointed tip sticking out to the side, marked with a few simple thick ridges, while keeping the stitch ring, smooth toy finish, scale, and position unchanged."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "3b-drake-claw.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "image_type": "3d",
+        "prompt": "Keep this single toy arm with the same rounded ball-shaped shoulder, muted moss green color, straight hanging pose, size and ring of thick bone white stitches. Replace the whole ram's horn below the stitches with a big chunky dragon foot: a wide, rounded moss green paw covered in a few large, simple, raised scales, with exactly three huge, thick, bone white claws spread wide apart like a fan and pointing down. Add a few of the same large simple scales to the limb. No horn, no spiral, no human hand. Smooth matte painted vinyl, rounded edges, thick simple shapes.",
+        "request_id": "grave-gardener-3b-drake-claw-attempt1",
+        "n": 1
+      },
+      "job_id": "9dd8cd1a-bd0c-4fea-b6df-df6dc22adac3",
+      "credits": 0.5,
+      "created_at": "2026-12-26T06:00:47.286Z",
+      "model": "frida",
+      "prompt": "Replace the cream-colored ram's horn spiral below the ring of thick bone-white stitches with a big chunky dragon foot: a wide, rounded moss green paw covered in a few large, simple, raised scales, with exactly three huge, thick, bone-white claws spread wide apart like a fan and pointing down, and add a few of the same large simple raised scales to the moss green limb above the stitches. Keep the single toy arm's rounded ball-shaped shoulder, muted moss green color, straight hanging pose, size, and stitch ring unchanged, with no horn, spiral, or human hand, in smooth matte painted vinyl with rounded edges and thick simple shapes against the plain gray background."
+    }
+  ]
+}

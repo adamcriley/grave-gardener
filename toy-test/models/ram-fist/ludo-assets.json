@@ -1,0 +1,99 @@
+{
+  "assets": [
+    {
+      "file": "ram-fist-1.glb",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-ram-fist-model-attempt1"
+      },
+      "job_id": "1156b1ad-5d5a-4f79-9bce-582c9200ac68",
+      "credits": 4,
+      "created_at": "2026-12-26T05:47:29.687Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/a1ec38e9ae98362ab41fd37851358767.glb"
+      }
+    },
+    {
+      "file": "ram-fist-2.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-ram-fist-model-attempt1"
+      },
+      "job_id": "1156b1ad-5d5a-4f79-9bce-582c9200ac68",
+      "credits": 4,
+      "created_at": "2026-12-26T05:47:29.687Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/a1ec38e9ae98362ab41fd37851358767.glb"
+      }
+    },
+    {
+      "file": "ram-fist-3.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-ram-fist-model-attempt1"
+      },
+      "job_id": "1156b1ad-5d5a-4f79-9bce-582c9200ac68",
+      "credits": 4,
+      "created_at": "2026-12-26T05:47:29.687Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/a1ec38e9ae98362ab41fd37851358767.glb"
+      }
+    },
+    {
+      "file": "ram-fist-4.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-ram-fist-model-attempt1"
+      },
+      "job_id": "1156b1ad-5d5a-4f79-9bce-582c9200ac68",
+      "credits": 4,
+      "created_at": "2026-12-26T05:47:29.687Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/a1ec38e9ae98362ab41fd37851358767.glb"
+      }
+    },
+    {
+      "file": "ram-fist-5.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2c-ram-fist\\2c-ram-fist-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-ram-fist-model-attempt1"
+      },
+      "job_id": "1156b1ad-5d5a-4f79-9bce-582c9200ac68",
+      "credits": 4,
+      "created_at": "2026-12-26T05:47:29.687Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/a1ec38e9ae98362ab41fd37851358767.glb"
+      }
+    }
+  ]
+}

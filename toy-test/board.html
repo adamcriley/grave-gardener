@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Grave Gardener toy test: six-toy board</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100dvh; display: flex; flex-direction: column; background: #e9e5dc; color: #2c2633; font: 15px/1.35 system-ui, sans-serif; }
+  #stage { flex: 1; min-height: 320px; position: relative; }
+  #stage canvas { display: block; position: absolute; inset: 0; touch-action: manipulation; }
+  #fps { position: absolute; z-index: 1; top: 6px; right: 8px; margin: 0; padding: 2px 8px; border-radius: 8px; background: #2c2633; color: #fff; font-variant-numeric: tabular-nums; }
+  #status { margin: 0; padding: 4px 12px; min-height: 48px; text-align: center; display: grid; place-items: center; }
+  nav { display: flex; gap: 6px; padding: 0 8px 6px; max-width: 560px; width: 100%; margin: 0 auto; }
+  button { flex: 1; min-height: 44px; padding: 0 4px; border: 2px solid #5d4a78; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-size: 14px; line-height: 1.1; cursor: pointer; }
+  button[aria-pressed="true"] { background: #5d4a78; color: #fff; }
+  button:disabled { opacity: .5; cursor: default; }
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<main id="stage"><p id="fps">– fps</p></main>
+<p id="status" role="status">Loading models…</p>
+<nav aria-label="Parts on the chosen toy">
+  <button data-arm="zombie-arm">Zombie arm</button>
+  <button data-arm="ram-fist">Ram Fist</button>
+  <button data-arm="drake-claw">Drake Claw</button>
+  <button data-extra="owl-skull">Owl Skull</button>
+  <button data-extra="moth-wings">Moth Wings</button>
+</nav>
+<nav aria-label="Movements">
+  <button id="tilt">Get hit</button>
+  <button id="topple">Topple</button>
+  <button id="speed">Speed test</button>
+</nav>
+<nav aria-label="Which way the toys face">
+  <button data-facing="faceoff">Face off</button>
+  <button data-facing="angled">Angled</button>
+  <button data-facing="front">All face me</button>
+</nav>
+<script type="module" src="board.js?v=2"></script>
+</body>
+</html>

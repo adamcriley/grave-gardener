@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "3c-owl-skull.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\1b-zombie-with-parts-v2.png",
+        "image_type": "3d",
+        "prompt": "Show only the owl skull hood of this toy, as a separate empty toy part, large and centered, front view. Remove the zombie completely, including its head, face, body, arms, wings and base. The hood is an oversized, hollow, helmet-like owl skull with two big round eye sockets and a short beak at the top front, side flaps that hang down to cover ears, a wide open front where a face would show, and an open bottom. The empty inside of the hood is visible through the opening. Smooth matte painted vinyl in bone white, thick walls, rounded edges, few details, no realistic bone texture, no teeth.",
+        "request_id": "grave-gardener-3c-owl-skull-attempt1",
+        "n": 1
+      },
+      "job_id": "09f62e5a-2238-45e8-a2e3-a7cc571fdbfc",
+      "credits": 0.5,
+      "created_at": "2026-12-26T06:00:53.644Z",
+      "model": "frida",
+      "prompt": "Remove the green zombie-like character completely, including its green head, half-closed eyes and face, cream shirt, purple outfit with green pockets, green arms and hands, purple patterned wings, legs, cream shoes, and the purple oval base, filling the entire removed area with the plain flat medium-gray background. Keep only the owl skull hood from this image, enlarged large and centered in a front view as a separate empty toy part floating on the gray background. Render it as an oversized, hollow, helmet-like owl skull in smooth matte painted vinyl bone white with thick walls and rounded edges, with two big round dark eye sockets on the upper front, a short pointed beak at the top front center, side flaps hanging down to cover where ears would be, a wide open front opening where the face would show, and an open bottom, with the empty dark inside of the hood clearly visible through the openings. Keep it as a clean simplified toy part with few details, no realistic bone texture, and no teeth along the opening."
+    }
+  ]
+}

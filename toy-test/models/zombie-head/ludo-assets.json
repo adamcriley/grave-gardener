@@ -1,0 +1,99 @@
+{
+  "assets": [
+    {
+      "file": "zombie-head-1.glb",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3a-head\\3a-head.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-zombie-head-model-attempt1"
+      },
+      "job_id": "ff0f099c-4c81-4ecb-b8e7-3bf58d611601",
+      "credits": 4,
+      "created_at": "2026-12-26T06:07:41.563Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/2b4680f7ec25b33a2a2c27baae6d5e31.glb"
+      }
+    },
+    {
+      "file": "zombie-head-2.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3a-head\\3a-head.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-zombie-head-model-attempt1"
+      },
+      "job_id": "ff0f099c-4c81-4ecb-b8e7-3bf58d611601",
+      "credits": 4,
+      "created_at": "2026-12-26T06:07:41.563Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/2b4680f7ec25b33a2a2c27baae6d5e31.glb"
+      }
+    },
+    {
+      "file": "zombie-head-3.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3a-head\\3a-head.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-zombie-head-model-attempt1"
+      },
+      "job_id": "ff0f099c-4c81-4ecb-b8e7-3bf58d611601",
+      "credits": 4,
+      "created_at": "2026-12-26T06:07:41.563Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/2b4680f7ec25b33a2a2c27baae6d5e31.glb"
+      }
+    },
+    {
+      "file": "zombie-head-4.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3a-head\\3a-head.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-zombie-head-model-attempt1"
+      },
+      "job_id": "ff0f099c-4c81-4ecb-b8e7-3bf58d611601",
+      "credits": 4,
+      "created_at": "2026-12-26T06:07:41.563Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/2b4680f7ec25b33a2a2c27baae6d5e31.glb"
+      }
+    },
+    {
+      "file": "zombie-head-5.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3a-head\\3a-head.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-zombie-head-model-attempt1"
+      },
+      "job_id": "ff0f099c-4c81-4ecb-b8e7-3bf58d611601",
+      "credits": 4,
+      "created_at": "2026-12-26T06:07:41.563Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/2b4680f7ec25b33a2a2c27baae6d5e31.glb"
+      }
+    }
+  ]
+}

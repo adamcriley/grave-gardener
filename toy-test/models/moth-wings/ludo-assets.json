@@ -1,0 +1,99 @@
+{
+  "assets": [
+    {
+      "file": "moth-wings-1.glb",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3d-moth-wings\\3d-moth-wings.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-moth-wings-model-attempt1"
+      },
+      "job_id": "896ad9d9-c3ef-4baa-9795-75d2bebfbdae",
+      "credits": 4,
+      "created_at": "2026-12-26T06:06:33.652Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d94eaa5084cc6ea54926ba89490a0ec5.glb"
+      }
+    },
+    {
+      "file": "moth-wings-2.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3d-moth-wings\\3d-moth-wings.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-moth-wings-model-attempt1"
+      },
+      "job_id": "896ad9d9-c3ef-4baa-9795-75d2bebfbdae",
+      "credits": 4,
+      "created_at": "2026-12-26T06:06:33.652Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d94eaa5084cc6ea54926ba89490a0ec5.glb"
+      }
+    },
+    {
+      "file": "moth-wings-3.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3d-moth-wings\\3d-moth-wings.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-moth-wings-model-attempt1"
+      },
+      "job_id": "896ad9d9-c3ef-4baa-9795-75d2bebfbdae",
+      "credits": 4,
+      "created_at": "2026-12-26T06:06:33.652Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d94eaa5084cc6ea54926ba89490a0ec5.glb"
+      }
+    },
+    {
+      "file": "moth-wings-4.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3d-moth-wings\\3d-moth-wings.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-moth-wings-model-attempt1"
+      },
+      "job_id": "896ad9d9-c3ef-4baa-9795-75d2bebfbdae",
+      "credits": 4,
+      "created_at": "2026-12-26T06:06:33.652Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d94eaa5084cc6ea54926ba89490a0ec5.glb"
+      }
+    },
+    {
+      "file": "moth-wings-5.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\3d-moth-wings\\3d-moth-wings.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-moth-wings-model-attempt1"
+      },
+      "job_id": "896ad9d9-c3ef-4baa-9795-75d2bebfbdae",
+      "credits": 4,
+      "created_at": "2026-12-26T06:06:33.652Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d94eaa5084cc6ea54926ba89490a0ec5.glb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "assets": [
+    {
+      "file": "clarence-head-1-1.glb",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\4b-clarence-head\\4b-clarence-head-fixed.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "clarence-head-1"
+      },
+      "job_id": "8fc81537-8dde-45be-814e-39faf09745f7",
+      "credits": 4,
+      "created_at": "2026-12-26T20:50:04.545Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d8f0510008c9535c51b92c23150350b1.glb"
+      }
+    },
+    {
+      "file": "clarence-head-1-2.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\4b-clarence-head\\4b-clarence-head-fixed.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "clarence-head-1"
+      },
+      "job_id": "8fc81537-8dde-45be-814e-39faf09745f7",
+      "credits": 4,
+      "created_at": "2026-12-26T20:50:04.545Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d8f0510008c9535c51b92c23150350b1.glb"
+      }
+    },
+    {
+      "file": "clarence-head-1-3.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\4b-clarence-head\\4b-clarence-head-fixed.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "clarence-head-1"
+      },
+      "job_id": "8fc81537-8dde-45be-814e-39faf09745f7",
+      "credits": 4,
+      "created_at": "2026-12-26T20:50:04.545Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d8f0510008c9535c51b92c23150350b1.glb"
+      }
+    },
+    {
+      "file": "clarence-head-1-4.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\4b-clarence-head\\4b-clarence-head-fixed.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "clarence-head-1"
+      },
+      "job_id": "8fc81537-8dde-45be-814e-39faf09745f7",
+      "credits": 4,
+      "created_at": "2026-12-26T20:50:04.545Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d8f0510008c9535c51b92c23150350b1.glb"
+      }
+    },
+    {
+      "file": "clarence-head-1-5.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\4b-clarence-head\\4b-clarence-head-fixed.png",
+        "model": "prop",
+        "target_num_faces": 1850,
+        "texture_size": 1024,
+        "request_id": "clarence-head-1"
+      },
+      "job_id": "8fc81537-8dde-45be-814e-39faf09745f7",
+      "credits": 4,
+      "created_at": "2026-12-26T20:50:04.545Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/d8f0510008c9535c51b92c23150350b1.glb"
+      }
+    }
+  ]
+}

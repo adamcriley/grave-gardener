@@ -1,0 +1,5 @@
+# Keys and local Ludo settings never belong in the repo
+.env
+.env.*
+*.key
+.ludo.json

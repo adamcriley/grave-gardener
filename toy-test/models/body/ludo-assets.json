@@ -1,0 +1,99 @@
+{
+  "assets": [
+    {
+      "file": "body-1.glb",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2a-body\\2a-body-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 4700,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-body-model-attempt1"
+      },
+      "job_id": "a66c9d6f-fe87-4578-be01-e2bfb708ac9a",
+      "credits": 4,
+      "created_at": "2026-12-26T05:49:30.353Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/045ccd62625964e54d35e773bacf030f.glb"
+      }
+    },
+    {
+      "file": "body-2.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2a-body\\2a-body-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 4700,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-body-model-attempt1"
+      },
+      "job_id": "a66c9d6f-fe87-4578-be01-e2bfb708ac9a",
+      "credits": 4,
+      "created_at": "2026-12-26T05:49:30.353Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/045ccd62625964e54d35e773bacf030f.glb"
+      }
+    },
+    {
+      "file": "body-3.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2a-body\\2a-body-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 4700,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-body-model-attempt1"
+      },
+      "job_id": "a66c9d6f-fe87-4578-be01-e2bfb708ac9a",
+      "credits": 4,
+      "created_at": "2026-12-26T05:49:30.353Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/045ccd62625964e54d35e773bacf030f.glb"
+      }
+    },
+    {
+      "file": "body-4.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2a-body\\2a-body-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 4700,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-body-model-attempt1"
+      },
+      "job_id": "a66c9d6f-fe87-4578-be01-e2bfb708ac9a",
+      "credits": 4,
+      "created_at": "2026-12-26T05:49:30.353Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/045ccd62625964e54d35e773bacf030f.glb"
+      }
+    },
+    {
+      "file": "body-5.png",
+      "command": "model create",
+      "operation_id": "create3DModel",
+      "body": {
+        "image": "..\\..\\pictures\\2a-body\\2a-body-attempt2.png",
+        "model": "prop",
+        "target_num_faces": 4700,
+        "texture_size": 1024,
+        "request_id": "grave-gardener-body-model-attempt1"
+      },
+      "job_id": "a66c9d6f-fe87-4578-be01-e2bfb708ac9a",
+      "credits": 4,
+      "created_at": "2026-12-26T05:49:30.353Z",
+      "model": "prop",
+      "result_urls": {
+        "model_url": "https://storage.googleapis.com/ludo-assets/api/045ccd62625964e54d35e773bacf030f.glb"
+      }
+    }
+  ]
+}

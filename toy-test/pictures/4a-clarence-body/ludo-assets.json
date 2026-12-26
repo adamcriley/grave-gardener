@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "file": "4a-clarence-body.png",
+      "command": "image edit",
+      "operation_id": "editImage",
+      "body": {
+        "image": "..\\2a-body\\2a-body-attempt2.png",
+        "image_type": "3d",
+        "prompt": "Turn this headless, armless toy body into a different character from the same toy set: a tall, thin, elegant zombie gentleman. The body is much taller and much narrower, with a long slim torso, a flat stomach, narrow shoulders and long thin legs. He wears a patched, old-fashioned dusty purple suit: a long buttoned tailcoat over a bone white shirt with a small low collar, slim trousers and bone white shoes, with a few moss green patches. Still no head and no arms. Keep the short moss green neck stump, the smooth closed rounded shoulders with a simple stitched armhole outline lying flat, nothing protruding, no hole and no stump. Keep the same flat round base, front view, muted colors, thick simple shapes and smooth matte painted vinyl. The whole toy fits in the picture.",
+        "request_id": "4a-clarence-body",
+        "n": 1
+      },
+      "job_id": "a50f89a0-bd16-4f1f-b805-4c4cf9e839f6",
+      "credits": 0.5,
+      "created_at": "2026-12-26T20:47:02.749Z",
+      "model": "frida",
+      "prompt": "Transform this plump headless, armless toy body into a much taller, much narrower elegant zombie gentleman toy, with a long slim torso, flat stomach, narrow shoulders, and long thin legs. Dress him in a patched, old-fashioned dusty purple suit consisting of a long buttoned tailcoat over a bone-white shirt with a small low collar, slim trousers, and bone-white shoes, with a few moss-green patches and simple stitching. Keep the short moss-green neck stump with no head, and smooth closed rounded shoulders with a simple stitched armhole outline lying flat, with no arms, holes, stumps, or protrusions. Keep the same flat round base, front view, muted colors, thick simple shapes, and smooth matte painted vinyl finish, with the whole toy fully fitting in the frame."
+    }
+  ]
+}
